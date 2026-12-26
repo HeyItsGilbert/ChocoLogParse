@@ -142,3 +142,5 @@ Works for Windows PowerShell and PowerShell Core (e.g.
 7).
 
 ## RELATED LINKS
+
+[https://heyitsgilbert.github.io/ChocoLogParse/en-US/Get-ChocoLogEntry/](https://heyitsgilbert.github.io/ChocoLogParse/en-US/Get-ChocoLogEntry/)
