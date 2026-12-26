@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-  Grab a single session from the latest log file. Defaults to last exection.
+  Grab a single session from the latest log file. Defaults to last execution.
 .DESCRIPTION
   Reads the latest log file and grabs the last session
 .NOTES
@@ -8,7 +8,7 @@
 .EXAMPLE
   Get-ChocoLogEntry
 
-  Grabs the laste entry from the latest log
+  Grabs the latest entry from the latest log
 .EXAMPLE
   Get-ChocoLogEntry -NoColor
 
@@ -57,7 +57,7 @@ function Get-ChocoLogEntry {
     # Print out in a format that's useful for Chef logging
     Write-Host ('Command: {0}' -F $entry.cli)
     Write-Host ('Exit Code: {0}' -F $entry.exitCode )
-    # This will print out the configuration in a more readble way
+    # This will print out the configuration in a more readable way
     Write-Host "Configuration: `n - "
     $entry.Configuration
 
