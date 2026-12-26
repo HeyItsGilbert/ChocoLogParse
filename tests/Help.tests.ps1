@@ -41,6 +41,8 @@ Describe "Test help for <_.Name>" -ForEach $commands {
         $commandParameters = global:FilterOutCommonParams -Params $command.ParameterSets.Parameters
         $script:commandParameterNames = $commandParameters.Name
         $script:helpLinks = $commandHelp.relatedLinks.navigationLink.uri
+        $helpParameters = global:FilterOutCommonParams -Params $commandHelp.Parameters.Parameter
+        $script:helpParameterNames = $helpParameters.Name
     }
 
     BeforeAll {
@@ -108,7 +110,7 @@ Describe "Test help for <_.Name>" -ForEach $commands {
 
         # Shouldn't find extra parameters in help.
         It "finds help parameter in code: <_>" {
-            $_ -in $parameterNames | Should -Be $true
+            $_ -in $commandParameterNames | Should -Be $true
         }
     }
 }

@@ -5,6 +5,8 @@
   Reads the latest log file and grabs the last session
 .NOTES
   Works for Windows PowerShell and PowerShell Core (e.g. 7).
+.LINK
+  https://heyitsgilbert.github.io/ChocoLogParse/en-US/Get-ChocoLogEntry/
 .EXAMPLE
   Get-ChocoLogEntry
 
