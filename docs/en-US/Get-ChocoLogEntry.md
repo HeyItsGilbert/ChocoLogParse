@@ -9,7 +9,7 @@ schema: 2.0.0
 
 ## SYNOPSIS
 Grab a single session from the latest log file.
-Defaults to last exection.
+Defaults to last execution.
 
 ## SYNTAX
 
@@ -28,7 +28,7 @@ Reads the latest log file and grabs the last session
 Get-ChocoLogEntry
 ```
 
-Grabs the laste entry from the latest log
+Grabs the latest entry from the latest log
 
 ## PARAMETERS
 
