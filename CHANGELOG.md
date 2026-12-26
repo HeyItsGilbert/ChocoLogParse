@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [1.1.1] Fix Non-Deterministic Session Selection
+
+### Fixed
+
+- `Get-ChocoLogEntry` and `Read-ChocoLog` could return the wrong
+  session depending on the PowerShell runtime (5.1 vs 7+), because
+  session ordering relied on a non-existent `Time` property. Sessions
+  are now ordered by the real `EndTime` property.
+  [#22](https://github.com/HeyItsGilbert/ChocoLogParse/issues/22)
+- Typos in `Get-ChocoLogEntry` comment-based help and generated docs.
+
 ## [1.1.0] Add -NoColor Switch Parameter
 
 ### Added
