@@ -5,7 +5,18 @@
     "dictionaries": [
         "powershell"
     ],
-    "words": [],
+    "words": [
+        "cmdletbinding",
+        "nologo",
+        "subkey",
+        "afaict",
+        "exitcode",
+        "proga",
+        "bhps",
+        "cmtrace",
+        "heyitsgilbert",
+        "juneb"
+    ],
     "ignoreWords": [
         "choco",
         "psake"
