@@ -122,8 +122,8 @@ Describe 'Read-ChocoLog' {
 
     It 'Parses the correct number of lines per session' {
       $script:multiple.Count | Should -Be 2
-      $script:multiple[0].logs.Count | Should -Be 9
-      $script:multiple[1].logs.Count | Should -Be 2
+      $script:multiple[0].logs.Count | Should -Be 2
+      $script:multiple[1].logs.Count | Should -Be 9
     }
   }
 }

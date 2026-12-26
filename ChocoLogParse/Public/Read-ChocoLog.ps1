@@ -124,6 +124,6 @@ function Read-ChocoLog {
 
   # Return the whole parsed object
   Write-Verbose "Returning results in descending order. Count: $($parsed.Count)"
-  $return = $parsed.Values | Sort-Object -Descending Time
+  $return = $parsed.Values | Sort-Object -Descending EndTime
   return $return
 }
